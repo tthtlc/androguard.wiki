@@ -1,4 +1,5 @@
-    USAGE
+**    USAGE**
+
         Androaxml
         Androapkinfo
         Androcsign
@@ -14,10 +15,10 @@
         Androxgmml
         Apkviewer
 
-USAGE
-Androaxml
 
-BlogPost1
+**Androaxml**
+
+http://androguard.blogspot.com/2011/03/androids-binary-xml.html
 
 You can used it to transform Android's binary XML (eg: AndroidManifest.xml) into classic xml (human readable ;)).
 
